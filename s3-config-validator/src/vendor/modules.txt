@@ -29,7 +29,7 @@ github.com/aws/aws-sdk-go-v2/internal/timeouts
 ## explicit; go 1.24
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream/eventstreamapi
-# github.com/aws/aws-sdk-go-v2/credentials v1.21.7
+# github.com/aws/aws-sdk-go-v2/credentials v1.21.8
 ## explicit; go 1.24
 github.com/aws/aws-sdk-go-v2/credentials
 github.com/aws/aws-sdk-go-v2/credentials/ec2rolecreds
@@ -70,13 +70,13 @@ github.com/aws/aws-sdk-go-v2/service/s3/internal/arn
 github.com/aws/aws-sdk-go-v2/service/s3/internal/customizations
 github.com/aws/aws-sdk-go-v2/service/s3/internal/endpoints
 github.com/aws/aws-sdk-go-v2/service/s3/types
-# github.com/aws/aws-sdk-go-v2/service/sts v1.54.0
+# github.com/aws/aws-sdk-go-v2/service/sts v1.55.0
 ## explicit; go 1.24
 github.com/aws/aws-sdk-go-v2/service/sts
 github.com/aws/aws-sdk-go-v2/service/sts/internal/endpoints
 github.com/aws/aws-sdk-go-v2/service/sts/schemas
 github.com/aws/aws-sdk-go-v2/service/sts/types
-# github.com/aws/smithy-go v1.28.13
+# github.com/aws/smithy-go v1.29.0
 ## explicit; go 1.24
 github.com/aws/smithy-go
 github.com/aws/smithy-go/auth
@@ -113,10 +113,6 @@ github.com/aws/smithy-go/transport/http/protocol/awsquery
 github.com/aws/smithy-go/transport/http/protocol/internal/query
 github.com/aws/smithy-go/transport/http/protocol/internal/xml
 github.com/aws/smithy-go/waiter
-# github.com/gkampitakis/ciinfo v0.3.5
-## explicit; go 1.20
-# github.com/gkampitakis/go-snaps v0.5.26
-## explicit; go 1.23
 # github.com/go-logr/logr v1.4.4
 ## explicit; go 1.18
 github.com/go-logr/logr
@@ -131,7 +127,7 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261202234627-4b15199a2382
+# github.com/google/pprof v0.0.0-20261207092506-5fc685c84086
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/maxbrunsfeld/counterfeiter/v6 v6.14.0
@@ -140,10 +136,8 @@ github.com/maxbrunsfeld/counterfeiter/v6
 github.com/maxbrunsfeld/counterfeiter/v6/arguments
 github.com/maxbrunsfeld/counterfeiter/v6/command
 github.com/maxbrunsfeld/counterfeiter/v6/generator
-# github.com/mfridman/tparse v0.20.0
+# github.com/onsi/ginkgo/v2 v2.36.0
 ## explicit; go 1.26.7
-# github.com/onsi/ginkgo/v2 v2.35.0
-## explicit; go 1.25.0
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
 github.com/onsi/ginkgo/v2/formatter
@@ -166,8 +160,8 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.44.0
-## explicit; go 1.25.0
+# github.com/onsi/gomega v1.45.0
+## explicit; go 1.26.0
 github.com/onsi/gomega
 github.com/onsi/gomega/format
 github.com/onsi/gomega/gbytes
@@ -182,20 +176,8 @@ github.com/onsi/gomega/matchers/support/goraph/edge
 github.com/onsi/gomega/matchers/support/goraph/node
 github.com/onsi/gomega/matchers/support/goraph/util
 github.com/onsi/gomega/types
-# github.com/rogpeppe/go-internal v1.16.0
-## explicit; go 1.25
-# github.com/sergi/go-diff v1.4.5
-## explicit; go 1.13
 # github.com/stretchr/testify v1.12.1
 ## explicit; go 1.17
-# github.com/tidwall/gjson v1.21.0
-## explicit; go 1.23
-# github.com/tidwall/match v1.2.0
-## explicit; go 1.15
-# github.com/tidwall/pretty v1.3.1
-## explicit; go 1.16
-# github.com/tidwall/sjson v1.2.11
-## explicit; go 1.23
 # go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
