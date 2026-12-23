@@ -87,8 +87,8 @@ resources:
 - name: golang-release
   type: git
   source:
-    uri: https://github.com/bosh-packages/golang-release.git
-    tag_filter: v*
+    uri: https://github.com/cloudfoundry/bosh-package-golang-release.git
+    branch: main
 - name: golang-release-image
   type: registry-image
   source:
